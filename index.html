@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maître Abbas Taous - Avocat أمنية à la Cour Suprême</title>
+    <!-- Google Fonts: Poppins & Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#accueil" class="logo-area">
+                <img src="logo1.png" alt="Logo Maître Abbas Taous" class="site-logo" onerror="this.style.display='none'; document.getElementById('fallback-logo').style.display='flex';">
+                <div id="fallback-logo" class="logo-placeholder" style="display:none;"><i class="fa-solid fa-scale-balanced"></i> Mᵉ Abbas</div>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#accueil" class="nav-link active">Accueil</a>
+                <a href="#apropos" class="nav-link">À propos</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#horaires" class="nav-link">Horaires</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero-section">
+        <!-- خلفية الفيديو بمقاس 1920x1080 ليعمل تلقائياً وبكتم صوت إجباري للمتصفحات -->
+        <video autoplay loop muted playsinline class="hero-video-bg">
+            <source src="assets/hero-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        
+        <div class="hero-overlay"></div>
+        
+        <div class="container hero-content">
+            <!-- الشعار مدمج فوق النصوص كغطاء (Couverture) ممركز تماماً -->
+            <img src="logo1.png" alt="Logo Maître Abbas Taous" class="hero-center-logo">
+            <h1 class="hero-title">Maître Abbas Taous</h1>
+            <p class="hero-subtitle">Avocat agréée à la Cour Suprême et au Conseil d'État</p>
+            <p class="hero-tagline">"La justice est le fondement de l'autorité. Votre confiance est notre couronne."</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Contactez-nous</a>
+                <a href="#localisation" class="btn btn-secondary"><i class="fa-solid fa-map-location-dot"></i> Voir la Carte</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- À propos Section -->
+    <section id="apropos" class="about-section">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">À Propos du Cabinet</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Plus de 15 ans d'expérience juridique</h3>
+                    <p>Dédiée à la defense de vos droits avec rigueur, intégrité et excellence professionnelle. Agréée auprès de la Cour Suprême et du Conseil d'État en Algérie, Maître Abbas Taous offre des conseils stratégiques et une representation solide pour les particuliers et les entreprises.</p>
+                    <blockquote class="about-quote">
+                        "Chaque dossier est unique, notre engagement envers la vérité et la justice reste absolu."
+                    </blockquote>
+                </div>
+                
+                <!-- Glossy Glassmorphic Native Progress Meters -->
+                <div class="about-meters-card blur-box">
+                    <h3 class="card-inner-title">Indicateurs de Performance</h3>
+                    
+                    <div class="meter-group">
+                        <div class="meter-label">
+                            <span>Taux de réussite des affaires</span>
+                            <span class="meter-value">87%</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar-fill" style="width: 87%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="meter-group">
+                        <div class="meter-label">
+                            <span>Dossiers Cour Suprême</span>
+                            <span class="meter-value">92%</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar-fill" style="width: 92%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="meter-group">
+                        <div class="meter-label">
+                            <span>Satisfaction des clients</span>
+                            <span class="meter-value">95%</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar-fill" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">Nos Services Juridiques</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card blur-box">
+                    <div class="service-icon"><i class="fa-solid fa-gavel"></i></div>
+                    <h3>Consultations</h3>
+                    <p>Analyses approfondies, avis juridiques stratégiques et conseils préventifs pour sécuriser toutes vos démarches légales.</p>
+                </div>
+                <div class="service-card blur-box">
+                    <div class="service-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                    <h3>Plaidoiries</h3>
+                    <p>Représentation rigoureuse et défense de vos intérêts devant toutes les instances judiciaires et les cours de justice.</p>
+                </div>
+                <div class="service-card blur-box">
+                    <div class="service-icon"><i class="fa-solid fa-file-signature"></i></div>
+                    <h3>Contrats</h3>
+                    <p>Rédaction, révision et négociation de contrats commerciaux, civils et protocoles d'accords sur mesure.</p>
+                </div>
+                <div class="service-card blur-box">
+                    <div class="service-icon"><i class="fa-solid fa-users-rectangle"></i></div>
+                    <h3>Droit de la Famille</h3>
+                    <p>Assistance humaine et experte pour les affaires de statut personnel, divorces, successions et garde d'enfants.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horaires Section -->
+    <section id="horaires" class="horaires-section">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">Heures d'Ouverture</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="table-responsive blur-box table-container-glass">
+                <table class="horaires-table">
+                    <thead>
+                        <tr>
+                            <th>Jour</th>
+                            <th>Heures de travail</th>
+                            <th>Statut</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Dimanche (Fête nationale)</td>
+                            <td>8:30–12:00, 13:00–16:00</td>
+                            <td><span class="status-badge alert-status">Les heures peuvent varier</span></td>
+                        </tr>
+                        <tr>
+                            <td>Lundi</td>
+                            <td>8:30–12:00, 13:00–16:00</td>
+                            <td><span class="status-badge open-status">Ouvert</span></td>
+                        </tr>
+                        <tr>
+                            <td>Mardi</td>
+                            <td>8:30–12:00, 13:00–16:00</td>
+                            <td><span class="status-badge open-status">Ouvert</span></td>
+                        </tr>
+                        <tr>
+                            <td>Mercredi</td>
+                            <td>8:30–12:00, 13:00–16:00</td>
+                            <td><span class="status-badge open-status">Ouvert</span></td>
+                        </tr>
+                        <tr>
+                            <td>Jeudi</td>
+                            <td>8:30–12:00, 13:00–16:00</td>
+                            <td><span class="status-badge open-status">Ouvert</span></td>
+                        </tr>
+                        <tr class="closed-row">
+                            <td>Vendredi</td>
+                            <td>Fermé</td>
+                            <td><span class="status-badge closed-status">Fermé</span></td>
+                        </tr>
+                        <tr class="closed-row">
+                            <td>Samedi</td>
+                            <td>Fermé</td>
+                            <td><span class="status-badge closed-status">Fermé</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Localisation Section -->
+    <section id="localisation" class="localisation-section">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">Emplacement du Cabinet</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="localisation-grid">
+                <div class="address-card blur-box">
+                    <h3><i class="fa-solid fa-building-shield"></i> Adresse Officielle</h3>
+                    <p class="address-text">Immeuble Tazoumbit 32, Bungalow, en face du stade Tigzirt-sur-Mer / W. Tizi-Ouzou</p>
+                    
+                    <div class="contact-fast-info">
+                        <p><i class="fa-solid fa-phone"></i> <strong>Fixe:</strong> 026 46 53 34</p>
+                        <p><i class="fa-solid fa-mobile-screen-button"></i> <strong>Mobile 1:</strong> 0553580368</p>
+                        <p><i class="fa-solid fa-mobile-screen-button"></i> <strong>Mobile 2:</strong> 0793239702</p>
+                    </div>
+                    <a href="https://www.google.com/maps/place/V4RH%2B3H7+Avocat+Tigzirt+Ma%C3%AEtre+ABBAS,+Tigzirt/@36.8901655,4.1289318,17z/data=!4m6!3m5!1s0x128d95001f322967:0xff8440834a1569c0!8m2!3d36.8901655!4d4.1289318!16s%2Fg%2F11x33pc99k?utm_campaign=ml-ardi-wv&g_ep=Eg1tbF8yMDI2MDYyOV8wIOC7DCoASAJQAQ%3D%3D" target="_blank" class="btn btn-primary btn-block"><i class="fa-solid fa-arrow-turn-up"></i> Ouvrir dans Google Maps</a>
+                </div>
+                
+                <div class="map-container blur-box">
+                    <iframe src="https://maps.google.com/maps?q=Tigzirt%20stade&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">Contactez Notre Cabinet</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-form-container blur-box">
+                    <form id="consultationForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nom Complet</label>
+                            <input type="text" id="name" required placeholder="Votre nom">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adresse Email</label>
+                            <input type="email" id="email" required placeholder="votre@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Numéro de Téléphone</label>
+                            <input type="tel" id="phone" required placeholder="05XXXXXXXX">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message / Détails de l'affaire</label>
+                            <textarea id="message" rows="5" required placeholder="Décrivez brièvement votre situation..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">Envoyer la demande</button>
+                    </form>
+                </div>
+                
+                <div class="direct-contact-cards">
+                    <div class="click-card blur-box">
+                        <i class="fa-solid fa-phone-volume card-icon"></i>
+                        <h4>Appel Direct (Fixe)</h4>
+                        <a href="tel:026465334" class="contact-link">026 46 53 34</a>
+                    </div>
+                    <div class="click-card blur-box">
+                        <i class="fa-solid fa-mobile-button card-icon"></i>
+                        <h4>Mobile (Ooredoo)</h4>
+                        <a href="tel:0553580368" class="contact-link">0553580368</a>
+                    </div>
+                    <div class="click-card blur-box">
+                        <i class="fa-solid fa-mobile-button card-icon"></i>
+                        <h4>Mobile (Djezzy)</h4>
+                        <a href="tel:0793239702" class="contact-link">0793239702</a>
+                    </div>
+                    <div class="click-card whatsapp-card blur-box">
+                        <i class="fa-brands fa-whatsapp card-icon"></i>
+                        <h4>WhatsApp Client</h4>
+                        <a href="https://wa.me/213553580368" target="_blank" class="contact-link">Discuter sur WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Maître Abbas Taous. Tous droits réservés.__dev@rayane.abbas</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top-btn" aria-label="Retour en haut">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="style.css"></script>
+    <script src="Javascript.js"></script>
+</body>
+</html>
